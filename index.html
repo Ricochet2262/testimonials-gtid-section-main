@@ -265,6 +265,39 @@
     right: 0;
 
   }
+
+  @media (max-width: 768px) {
+    .container {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      max-width: 100%;
+      box-sizing: border-box;
+    }
+
+    .quote {
+      display: none;
+    }
+
+    .card1,
+    .card2,
+    .card3,
+    .card4,
+    .card5 {
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .body {
+      display: flex;
+      box-sizing: border-box;
+      overflow-x: hidden;
+      width: 100%;
+      margin: 0;
+      padding: 0;
+    }
+
+  }
 </style>
 
 </html>
